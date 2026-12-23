@@ -1,5 +1,5 @@
 # Electrical Studio
-
+![Electrical Studio](captura.png)
 Editor de esquemas eléctricos de mando y potencia con simulación en tiempo real.
 Python + tkinter, sin dependencias externas. Se ejecuta sin web y puede
 empaquetarse en un único `.exe` portable.
