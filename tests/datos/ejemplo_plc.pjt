@@ -1,0 +1,360 @@
+{
+  "version": 6,
+  "next_id": 10,
+  "info": {
+    "title": "",
+    "company": "",
+    "author": "",
+    "verifier": "",
+    "date_drawn": "18/12/2026",
+    "date_checked": "",
+    "version": ""
+  },
+  "modbus": {
+    "entradas": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "salidas": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ana_entradas": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ana_salidas": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "sheets": [
+    {
+      "version": 6,
+      "name": "Hoja 1",
+      "next_id": 1,
+      "comps": [
+        {
+          "id": 1,
+          "type": "LOGO8",
+          "x": 860,
+          "y": 580,
+          "rot": 0,
+          "flip": 0,
+          "label": "-PLC1",
+          "delay": 5.0
+        },
+        {
+          "id": 2,
+          "type": "X_L",
+          "x": 560,
+          "y": 40,
+          "rot": 0,
+          "flip": 0,
+          "label": "-X1",
+          "delay": 5.0,
+          "feat": "6mm",
+          "loc": "Panel de montaje",
+          "maker": "Denor",
+          "ref": "JXB-6 Grey",
+          "desc": "Borna conexión eléctrica 6mm carril DIN 41A 690V AC Gris",
+          "comment": "Borna alimentación fase"
+        },
+        {
+          "id": 3,
+          "type": "X_N",
+          "x": 620,
+          "y": 120,
+          "rot": 0,
+          "flip": 0,
+          "label": "-X1",
+          "delay": 5.0,
+          "feat": "6mm",
+          "loc": "Panel de montaje",
+          "maker": "Denor",
+          "ref": "JXB2-6 Blue",
+          "desc": "Borna conexión eléctrica 6mm carril DIN 41A 690V AC Azul",
+          "comment": "Borna alimentación neutro"
+        },
+        {
+          "id": 4,
+          "type": "PB_NO",
+          "x": 680,
+          "y": 80,
+          "rot": 0,
+          "flip": 0,
+          "label": "-S1",
+          "delay": 5.0,
+          "feat": "1 NA",
+          "loc": "Puerta armario",
+          "maker": "Tracon",
+          "ref": "NYG3-G",
+          "desc": "Pulsador verde 22mm 1NA"
+        },
+        {
+          "id": 8,
+          "type": "LAMP",
+          "x": 620,
+          "y": 1180,
+          "rot": 0,
+          "flip": 0,
+          "label": "-H1",
+          "delay": 5.0,
+          "loc": "Puerta armario",
+          "maker": "Mixvil",
+          "ref": "AD22/R/230",
+          "desc": "Piloto LED Rojo 22mm 230V AC tornillo"
+        },
+        {
+          "id": 9,
+          "type": "X_N",
+          "x": 720,
+          "y": 1200,
+          "rot": 0,
+          "flip": 0,
+          "label": "-X1",
+          "delay": 5.0,
+          "feat": "6mm",
+          "loc": "Panel de montaje",
+          "maker": "Denor",
+          "ref": "JXB2-6 Blue",
+          "desc": "Borna conexión eléctrica 6mm carril DIN 41A 690V AC Azul",
+          "comment": "Borna alimentación neutro"
+        }
+      ],
+      "wires": [
+        {
+          "x1": 560,
+          "y1": 60,
+          "x2": 560,
+          "y2": 80,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 680,
+          "y1": 120,
+          "x2": 680,
+          "y2": 140,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 680,
+          "y1": 40,
+          "x2": 680,
+          "y2": 20,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 680,
+          "y1": 20,
+          "x2": 600,
+          "y2": 20,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 600,
+          "y1": 20,
+          "x2": 600,
+          "y2": 80,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 560,
+          "y1": 80,
+          "x2": 560,
+          "y2": 140,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 600,
+          "y1": 80,
+          "x2": 560,
+          "y2": 80,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 560,
+          "y1": 80,
+          "x2": 300,
+          "y2": 80,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 300,
+          "y1": 80,
+          "x2": 300,
+          "y2": 1160,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 300,
+          "y1": 1160,
+          "x2": 560,
+          "y2": 1160,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 560,
+          "y1": 1020,
+          "x2": 560,
+          "y2": 1160,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 620,
+          "y1": 1220,
+          "x2": 620,
+          "y2": 1240,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 620,
+          "y1": 1240,
+          "x2": 720,
+          "y2": 1240,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 720,
+          "y1": 1240,
+          "x2": 720,
+          "y2": 1220,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 620,
+          "y1": 1020,
+          "x2": 620,
+          "y2": 1140,
+          "color": "#d32f2f",
+          "width": 2
+        }
+      ],
+      "shapes": [],
+      "paper": "A4",
+      "titleblock": false,
+      "kind": "esquema"
+    },
+    {
+      "version": 6,
+      "name": "Diagrama de contactos",
+      "next_id": 1,
+      "comps": [
+        {
+          "id": 5,
+          "type": "LD_P",
+          "x": 80,
+          "y": 80,
+          "rot": 0,
+          "flip": 0,
+          "label": "",
+          "delay": 5.0
+        },
+        {
+          "id": 6,
+          "type": "LD_NO",
+          "x": 160,
+          "y": 240,
+          "rot": 0,
+          "flip": 0,
+          "label": "I1",
+          "delay": 5.0
+        },
+        {
+          "id": 7,
+          "type": "LD_COIL",
+          "x": 320,
+          "y": 240,
+          "rot": 0,
+          "flip": 0,
+          "label": "Q1",
+          "delay": 5.0
+        }
+      ],
+      "wires": [
+        {
+          "x1": 80,
+          "y1": 100,
+          "x2": 80,
+          "y2": 240,
+          "color": "#d32f2f",
+          "width": 4
+        },
+        {
+          "x1": 80,
+          "y1": 240,
+          "x2": 80,
+          "y2": 1080,
+          "color": "#d32f2f",
+          "width": 4
+        },
+        {
+          "x1": 120,
+          "y1": 240,
+          "x2": 80,
+          "y2": 240,
+          "color": "#d32f2f",
+          "width": 2
+        },
+        {
+          "x1": 200,
+          "y1": 240,
+          "x2": 280,
+          "y2": 240,
+          "color": "#d32f2f",
+          "width": 2
+        }
+      ],
+      "shapes": [],
+      "paper": "A4",
+      "titleblock": true,
+      "kind": "contactos"
+    }
+  ]
+}
